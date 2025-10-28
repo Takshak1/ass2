@@ -1,0 +1,151 @@
+
+===== New Run at 2025-10-26 18:59:49 =====
+DNS Listener running on 10.0.0.5:53 ...
+
+[2025-10-26 19:06:40] Query from 10.0.0.1 for google.com.
+  Step 1 | Mode: Iterative | Stage: Timeout | Server: 198.41.0.4 | RTT: None ms
+    Response:
+      No response (timeout)
+
+  Total resolution time: 2002.34 ms
+  Resolution failed.
+
+
+[2025-10-26 19:06:45] Query from 10.0.0.1 for google.com.
+  Step 1 | Mode: Iterative | Stage: Timeout | Server: 198.41.0.4 | RTT: None ms
+    Response:
+      No response (timeout)
+
+  Total resolution time: 2003.81 ms
+  Resolution failed.
+
+
+[2025-10-26 19:06:50] Query from 10.0.0.1 for google.com.
+  Step 1 | Mode: Iterative | Stage: Timeout | Server: 198.41.0.4 | RTT: None ms
+    Response:
+      No response (timeout)
+
+  Total resolution time: 2002.41 ms
+  Resolution failed.
+
+
+================================================================================
+Custom DNS Resolver - Started at 2025-10-26 19:31:37
+================================================================================
+Configuration:
+  Listening on: 10.0.0.5:53
+  Resolution mode: Iterative (with fallback)
+  Local Resolver: 8.8.8.8 (Enabled: True)
+  Cache: Enabled (TTL: 300 seconds)
+  Root servers: 198.41.0.4, 199.9.14.201, 192.33.4.12
+
+Note: In Mininet, root servers may timeout. Using 8.8.8.8 as fallback.
+
+
+[2025-10-26 19:32:18] Query from 10.0.0.1 for www.google.com.
+  Step 1 | Mode: Iterative | Stage: Timeout | Server: 198.41.0.4 | RTT: None ms
+    Response:
+      No response (timeout)
+
+  Total resolution time: 2001.62 ms
+  Resolution failed.
+
+
+[2025-10-26 19:32:23] Query from 10.0.0.1 for www.google.com.
+  Step 1 | Mode: Iterative | Stage: Timeout | Server: 198.41.0.4 | RTT: None ms
+    Response:
+      No response (timeout)
+
+  Total resolution time: 2005.42 ms
+  Resolution failed.
+
+
+[2025-10-26 19:32:28] Query from 10.0.0.1 for www.google.com.
+  Step 1 | Mode: Iterative | Stage: Timeout | Server: 198.41.0.4 | RTT: None ms
+    Response:
+      No response (timeout)
+
+  Total resolution time: 2003.94 ms
+  Resolution failed.
+
+
+================================================================================
+Custom DNS Resolver - Started at 2025-10-26 19:35:21
+================================================================================
+Configuration:
+  Listening on: 10.0.0.5:53
+  Resolution mode: Iterative (with fallback)
+  Local Resolver: 8.8.8.8 (Enabled: True)
+  Cache: Enabled (TTL: 300 seconds)
+  Root servers: 198.41.0.4, 199.9.14.201, 192.33.4.12
+
+Note: In Mininet, root servers may timeout. Using 8.8.8.8 as fallback.
+
+Waiting for DNS queries...
+
+
+--------------------------------------------------------------------------------
+Query #1 | Timestamp: 2025-10-26 19:36:10 | From: 10.0.0.1
+Domain: www.google.com.
+--------------------------------------------------------------------------------
+
+  [Step 1] External Resolver Server
+    Timestamp:       2025-10-26 19:36:10
+    Domain Queried:  www.google.com.
+    Resolution Mode: Recursive (Fallback)
+    DNS Server IP:   8.8.8.8
+    Stage:           External Resolver
+    Response Type:   Error
+    RTT:             N/A ms
+    Cache Status:    MISS
+    Response/Referral:
+      - Failed: timeout
+
+  Total Resolution Time: 3003.86 ms
+  Final Status: FAILED
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+Query #2 | Timestamp: 2025-10-26 19:36:15 | From: 10.0.0.1
+Domain: www.google.com.
+--------------------------------------------------------------------------------
+
+  [Step 1] External Resolver Server
+    Timestamp:       2025-10-26 19:36:15
+    Domain Queried:  www.google.com.
+    Resolution Mode: Recursive (Fallback)
+    DNS Server IP:   8.8.8.8
+    Stage:           External Resolver
+    Response Type:   Error
+    RTT:             N/A ms
+    Cache Status:    MISS
+    Response/Referral:
+      - Failed: timeout
+
+  Total Resolution Time: 3003.62 ms
+  Final Status: FAILED
+--------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+Query #3 | Timestamp: 2025-10-26 19:36:20 | From: 10.0.0.1
+Domain: www.google.com.
+--------------------------------------------------------------------------------
+
+  [Step 1] External Resolver Server
+    Timestamp:       2025-10-26 19:36:20
+    Domain Queried:  www.google.com.
+    Resolution Mode: Recursive (Fallback)
+    DNS Server IP:   8.8.8.8
+    Stage:           External Resolver
+    Response Type:   Error
+    RTT:             N/A ms
+    Cache Status:    MISS
+    Response/Referral:
+      - Failed: timeout
+
+  Total Resolution Time: 3003.75 ms
+  Final Status: FAILED
+--------------------------------------------------------------------------------
+
